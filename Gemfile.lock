@@ -26,12 +26,8 @@ GEM
     connection_pool (3.0.3)
     contracts (0.17.3)
     dotenv (3.2.0)
-    drb (2.3.0)
-    em-websocket (0.5.3)
-      eventmachine (>= 0.12.9)
-      http_parser.rb (~> 0)
+    drb (2.3.2)
     erubi (1.13.1)
-    eventmachine (1.2.7)
     execjs (2.10.2)
       json (>= 2)
     fast_blank (1.0.1)
@@ -45,10 +41,9 @@ GEM
       concurrent-ruby (~> 1.0)
     hashie (5.2.0)
       logger
-    http_parser.rb (0.8.1)
     i18n (1.14.8)
       concurrent-ruby (~> 1.0)
-    json (3.3.1)
+    json (3.3.2)
     kramdown (2.6.1)
       rexml (>= 3.4.4)
     listen (3.10.1)
@@ -90,10 +85,6 @@ GEM
       toml
       uglifier (>= 3, < 5)
       webrick
-    middleman-livereload (3.5.0)
-      em-websocket (~> 0.5.1)
-      middleman-core (>= 3.3)
-      rack-livereload (~> 0.6.1)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -106,15 +97,13 @@ GEM
     parslet (2.0.0)
     prism (2.3.0)
     public_suffix (7.1.0)
-    rack (3.1.24)
-    rack-livereload (0.6.1)
-      rack (>= 3.0, < 3.2)
+    rack (3.2.9)
     rackup (2.3.1)
       rack (>= 3)
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
-    rexml (3.4.8)
+    rexml (3.5.3)
     sassc (2.4.0)
       ffi (~> 1.9)
     securerandom (0.4.1)
@@ -136,7 +125,6 @@ PLATFORMS
 
 DEPENDENCIES
   middleman (~> 4.6)
-  middleman-livereload
 
 BUNDLED WITH
-  4.1.2
+  4.1.4
